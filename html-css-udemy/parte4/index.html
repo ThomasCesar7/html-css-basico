@@ -1,94 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Formulário</title>
 
     <style>
         body {
             font-family: sans-serif;
         }
 
-        table {
-            border-collapse: collapse;
-            width: 800px;
-        }
-
-        table td, table th {
-            border: 1px solid #ccc;
-            padding: 5px;
-            text-align: left;
-        }
-
-        table caption {
-            caption-side: bottom;
-            text-align: right;
-            font-style: italic;
-            font-size: 14px;
-            margin-bottom: 5px 0;
-        }
-
-        tfoot td, table th {
-            background: #ddd;
-        }
-
-        .responsive-table {
-            max-width: 100%;
-            overflow-x: auto;
+        label {
+            cursor: pointer;
         }
     </style>
 </head>
 <body>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis quis aliquid repellat magnam maiores eveniet. Molestiae consequatur magni sed mollitia repellat doloremque eligendi alias? Esse magni maxime natus id suscipit?</p>
+        <form action="#" method="get" target="_blank" autocomplete="off">
+            <p>O meu formulário</p>
 
-    <div class="responsive-table">
-        <table>
-            <!--Cria uma descrição para a tabela-->
-            <caption>Uma descrição de tabela</caption>
-            <!--Cria o cabeçalho da tabela-->
-            <thead>
-                <!--Cria uma linha-->
-                <tr>
-                    <!--Cria uma coluna dentro do cabeçalho-->
-                    <th>Título 1</th>
-                    <th>Título 2</th>
-                    <th>Título 3</th>
-                </tr>
-            </thead>
-                <!--Monta o corpo da tabela-->
-                <tbody>
-                    <!--Primeira linha do corpo-->
-                    <tr>
-                        <!--Cria uma coluna dentro do corpo-->
-                        <td>Corpo 1</td>
-                        <td>Corpo 2</td>
-                        <td>Corpo 3</td>
-                    </tr>
-                    <!--Segunda linha do corpo-->
-                    <tr>
-                        <td colspan="2">Aqui</td>
-                        <td>Corpo 3</td>
-                    </tr>
-        
-                    <!--Terceira linha do corpo-->
-                    <tr>
-                        <td>Corpo 1</td>
-                        <td>Corpo 2</td>
-                        <td>Corpo 3</td>
-                    </tr>
-                </tbody>
-                <!--Cria um rodapé para a tabela-->
-                <tfoot>
-                    <tr>
-                        <td colspan="2" rowspan="2"></td>
-                        <td>TOTAL:</td>
-                    </tr>
-                    <tr>
-                        <td>R$555</td>
-                    </tr>
-                </tfoot>
-        </table>
-    </div>
+            <p>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome">
+            </p>
+            
+            <p>
+                <label for="dev1">Sou um dev1</label>
+                <input type="checkbox" id="dev1" name="dev1" value="sim"><br>
+                
+                <label for="dev2">Sou um dev2</label>
+                <input type="checkbox" id="dev2" name="dev2" value="sim"><br>
+
+                <label for="dev3">Sou um dev3</label>
+                <input type="checkbox" id="dev3" name="dev3" value="sim">
+            </p>
+
+             <p>
+                Gênero:<br>
+                <label for="feminino">Feminino</label>
+                <input type="radio" id="feminino" name="genero" value="feminino"><br>
+
+                <label for="masculino">Masculino</label>
+                <input type="radio" id="masculino" name="genero" value="masculino"><br>
+
+                <label for="outro_outra">Outro ou Outra</label>
+                <input type="radio" id="outro_outra" name="genero" value="outro_outra">
+            </p>
+
+            <p>
+                <button type="reset">Reset</button>
+                <button type="submit">Enviar</button>
+            </p>
+        </form>
 </body>
 </html>
