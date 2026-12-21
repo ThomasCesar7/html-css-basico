@@ -48,6 +48,44 @@
             </p>
 
             <p>
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" value="2026-12-21">
+            </p>
+            
+            <p>
+                <label for="datetime">Date:</label>
+                <input type="datetime-local" id="datetime" name="datetime" value="2026-12-21T10:19">
+            </p>
+
+            <p>
+                <label for="time">Date:</label>
+                <input type="time" id="time" name="time" value="10:19:01">
+            </p>
+            
+            <p>
+                <label for="cor">Cor preferida:</label>
+                <input type="color" id="cor" name="cor" value="#FF0000">
+            </p>
+            
+            <p>
+                <label for="email">Seu e-mail:</label>
+                <input type="email" id="email" name="email" placeholder="ex.: email@email.com">
+            </p>
+            
+            <!-- images/* significa que vai aceitar todo tipo de imagem-->
+            <p>
+                <label for="file">Sua foto:</label>
+                <input type="file" id="file" name="file" 
+                accept=".png,.svg,images/*" multiple>
+            </p>
+
+            <p>
+                <label for="number">Number:</label>
+                <input type="number" id="number" name="number"
+                min="10", max="50">
+            </p>
+
+            <p>
                 <button type="reset">Reset</button>
                 <button type="submit">Enviar</button>
             </p>
