@@ -71,7 +71,12 @@
                 <label for="email">Seu e-mail:</label>
                 <input type="email" id="email" name="email" placeholder="ex.: email@email.com">
             </p>
-            
+    
+            <p>
+                <label for="password">Sua senha:</label>
+                <input type="password" id="password" name="password" placeholder="Digite sua senha">
+            </p>
+
             <!-- images/* significa que vai aceitar todo tipo de imagem-->
             <p>
                 <label for="file">Sua foto:</label>
@@ -85,15 +90,56 @@
                 min="10", max="50">
             </p>
 
-            <p>
-                <button type="reset">Reset</button>
-                <button type="submit">Enviar</button>
-            </p>
 
             <p>
                 <label for="range">range:</label>
-                <input type="range" id="range" name="range"
-                min="0" max="10" step="2">
+                <input type="range" id="range" name="range" list="tickmarks">
+            </p>
+
+            <datalist id="tickmarks">
+                <option value="0" label="0%">
+                <option value="10">
+                <option value="20">
+                <option value="30">
+                <option value="40">
+                <option value="50" label="50%">
+                <option value="60">
+                <option value="70">
+                <option value="80">
+                <option value="90">
+                <option value="100" label="100%">
+            </datalist>
+
+            <p>
+                <label for="url">Sua url:</label>
+                <input type="url" id="url" name="url" placeholder="Digite uma url">
+            </p>
+
+            <p>
+                <label for="search">Pesquisa:</label>
+                <input type="search" id="search" name="search" placeholder="Search">
+            </p>
+
+            <p>
+                <label for="select">Selecione alguma opção:</label>
+                <select id="select" name="select" multiple>
+                    <optgroup label="Teste">
+                        <option value="qualquer 1" label="Valor 1">
+                        <option value="qualquer 2" label="Valor 2" disabled>
+                        <option value="qualquer 3" label="Valor 3" selected>
+                        <option value="qualquer 4" label="Valor 4">
+                    </optgroup>
+                </select>
+            </p>
+
+            <p>
+                <label for="textarea">textarea:</label>
+                <textarea name="textarea" id="textarea" rows="3" cols="9"></textarea>
+            </p>
+
+            <p>
+                <button type="reset">Reset</button>
+                <button type="submit">Enviar</button>
             </p>
 
         </form>
