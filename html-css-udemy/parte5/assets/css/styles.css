@@ -7,7 +7,23 @@
     color: red;
 }
 
-.main-content h2.heading {
+body div.main-content h2.heading {
     font-style: italic;
+    color: red;
+}
+
+div {
+    color: initial;
+    margin-left: 10px;
+}
+
+
+/*
+Para fazer a chamada de uma classe dentro de outra classe, é preciso que esteja separada cada chamada.
+
+EX: .pai.filha  <- Não pode, pois isso será lido assim: 'pai filha' logo essa classe não existe
+    .pai .filha <- Pode, assim você irá estar chamando as classes corretamente !!!
+*/
+.pai > .filha > span > .filha{
     color: red;
 }
