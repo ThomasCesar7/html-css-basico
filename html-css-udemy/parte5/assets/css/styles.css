@@ -1,6 +1,13 @@
-.caixa {
-    background: red;
-    height: 120px;
-    width: 120px;
+* {
+    margin: 0;
+    padding: 0;
 }
 
+h1, p {
+    color:purple;
+}
+
+body div section p,
+body div section h1 {
+    color: red;
+}
