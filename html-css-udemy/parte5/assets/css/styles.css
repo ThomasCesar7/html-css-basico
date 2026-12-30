@@ -7,7 +7,7 @@
     color: red;
 }
 
-[meu-atributo="valor"] {
+[meu-atributo*="ou qua"] {
     color: red;
 }
 
